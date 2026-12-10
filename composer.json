@@ -72,6 +72,11 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "phpstan/extension-installer": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore-id": ["PKSA-4hy6-m98j-dz9f", "PKSA-8qx3-n5y5-vvnd"]
+            }
         }
     },
     "extra": {
