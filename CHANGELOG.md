@@ -2,6 +2,19 @@
 
 All notable changes to `laravel-liquid` will be documented in this file.
 
+## v0.7.1 - 2026-12-10
+
+### Security
+
+* Requires `keepsuit/liquid` `^0.13.1 || ^0.14.1`, the releases that fix [GHSA-66qm-hr9q-2q24](https://github.com/keepsuit/php-liquid/security/advisories/GHSA-66qm-hr9q-2q24) (`#[Hidden]` public `Drop` properties readable from templates).
+
+### What's changed
+
+* Added support for `keepsuit/liquid` `0.14`. It ships its own breaking changes (lazy range iteration, `slice` render score, `Range::slice()` and `ForTag` signatures): see the `keepsuit/liquid` [v0.14.0 release notes](https://github.com/keepsuit/php-liquid/releases/tag/v0.14.0).
+* Tested on PHP 8.6 (Laravel 13).
+
+**Full Changelog**: https://github.com/keepsuit/laravel-liquid/compare/v0.7.0...v0.7.1
+
 ## v0.7.0 - 2026-11-02
 
 ### Breaking changes
@@ -30,7 +43,7 @@ All notable changes to `laravel-liquid` will be documented in this file.
 
 ### What's Changed
 
-* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/41
+* Bump actions/checkout from 6 to 7 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/41
 * Added support for `keepsuit/liquid` v0.11
 
 **Full Changelog**: https://github.com/keepsuit/laravel-liquid/compare/v0.6.1...v0.6.2
@@ -39,9 +52,9 @@ All notable changes to `laravel-liquid` will be documented in this file.
 
 ### What's Changed
 
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/38
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/39
-* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/40
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/38
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/39
+* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/40
 * Added support for keepsuit/liquid 0.10
 
 **Full Changelog**: https://github.com/keepsuit/laravel-liquid/compare/v0.6.0...v0.6.1
@@ -61,12 +74,12 @@ All notable changes to `laravel-liquid` will be documented in this file.
 
 * Allow `symfony/var-exporter` v8
 * Improve DebugFilters on nested structures
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/29
-* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/32
-* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/31
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/33
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/34
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/keepsuit/laravel-liquid/pull/35
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/29
+* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/32
+* Bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/31
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/33
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/34
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/keepsuit/laravel-liquid/pull/35
 
 **Full Changelog**: https://github.com/keepsuit/laravel-liquid/compare/v0.5.4...v0.5.5
 
