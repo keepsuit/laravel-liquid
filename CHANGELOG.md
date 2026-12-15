@@ -2,6 +2,15 @@
 
 All notable changes to `laravel-liquid` will be documented in this file.
 
+## v0.7.2 - 2026-12-15
+
+### What's changed
+
+* Added support for `keepsuit/liquid` `1.0`. It ships its own breaking changes: see the `keepsuit/liquid` [UPGRADING guide](https://github.com/keepsuit/php-liquid/blob/main/UPGRADING.md). (#44)
+* Calls `EnvironmentFactory::setFileSystem()` with the casing used by `keepsuit/liquid` 1.0; nothing changes on 0.13 and 0.14. (#44)
+
+**Full Changelog**: https://github.com/keepsuit/laravel-liquid/compare/v0.7.1...v0.7.2
+
 ## v0.7.1 - 2026-12-10
 
 ### Security
