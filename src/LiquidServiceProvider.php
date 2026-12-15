@@ -43,7 +43,7 @@ class LiquidServiceProvider extends PackageServiceProvider
             );
 
             $environment = EnvironmentFactory::new()
-                ->setFilesystem($filesystem)
+                ->setFileSystem($filesystem)
                 ->setTemplatesCache($templatesCache)
                 ->setRethrowErrors($app->hasDebugModeEnabled())
                 ->setStrictVariables(config()->boolean('liquid.strict_variables', false))

@@ -91,9 +91,9 @@ test('vite tag exports entrypoints after parsing with custom directory', functio
 
 test('vite tag exports preloads after rendering', function () {
     $template = parseLiquidString($this->environment, '{% vite "resources/js/app.js" %}');
-    $template->render($this->environment->newRenderContext());
+    $template->render($context = $this->environment->newRenderContext());
 
-    $outputs = $template->getState()->outputs->all();
+    $outputs = $context->getOutputs()->all();
 
     expect($outputs)
         ->toHaveKey('vite_entrypoints')
@@ -114,9 +114,9 @@ test('vite tag exports preloads after rendering with custom directory', function
     makeViteManifest('custom');
 
     $template = parseLiquidString($this->environment, '{% vite "resources/js/app.js", directory: "custom" %}');
-    $template->render($this->environment->newRenderContext());
+    $template->render($context = $this->environment->newRenderContext());
 
-    $outputs = $template->getState()->outputs->all();
+    $outputs = $context->getOutputs()->all();
 
     expect($outputs)
         ->toHaveKey('vite_entrypoints')
