@@ -21,7 +21,7 @@ beforeEach(function () {
     $this->app->bind(\Illuminate\Contracts\View\Factory::class, fn () => $viewFactory);
     $this->app->bind('liquid.environment', fn () => $this->app->make('liquid.factory')
         ->setTemplatesCache(new LaravelTemplatesCache($this->compiler))
-        ->setFilesystem(new LaravelLiquidFileSystem($this->compiler))
+        ->setFileSystem(new LaravelLiquidFileSystem($this->compiler))
         ->build());
 });
 
